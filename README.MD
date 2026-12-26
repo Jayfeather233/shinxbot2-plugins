@@ -1,5 +1,7 @@
 [shinxbot2](https://github.com/Jayfeather233/shinxbot2) 的插件仓。
 
+> **Python 重写版：** 默认插件的 Python 实现与兼容插件运行时见 [shinxbot2-py](https://github.com/Jayfeather233/shinxbot2-py)。
+
 [Documents](./README_EN.md)/[文档](./README.md)
 
 ## 插件包含

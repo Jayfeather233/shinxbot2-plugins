@@ -1,5 +1,7 @@
 Plugins repo for [shinxbot2](https://github.com/Jayfeather233/shinxbot2).
 
+> **Python rewrite:** See [shinxbot2-py](https://github.com/Jayfeather233/shinxbot2-py) for the Python plugin runtime and ports of these default plugins.
+
 ## Features included
 
 - Stinky Number Argument Validator, from: [itorr](https://github.com/itorr/homo)
